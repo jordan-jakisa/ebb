@@ -2,6 +2,10 @@
 
 A small macOS menu bar app that shows how much of your Claude and Codex plan limits you have left.
 
+<p align="center">
+  <img src="assets/screenshot.png" width="365" alt="Ebb showing Claude and Codex usage">
+</p>
+
 Click the icon in the menu bar and a panel shows, for each provider:
 
 - the plan limit windows (5 hours, 7 days, 30 days) and the percent left in each
