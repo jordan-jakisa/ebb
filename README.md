@@ -14,6 +14,8 @@ Click the icon in the menu bar and a panel shows, for each provider:
 
 It is built with Swift, AppKit and SwiftUI, and it is light on resources: no polling, no background requests, about 70 MB and 0.1% CPU when idle.
 
+To read how I use it to make one weekly Claude quota last the whole week, see [How I manage my AI usage in 2026](https://jordanjakisa.me/writing/how-i-manage-my-ai-usage-in-2026).
+
 ## Where the numbers come from
 
 Ebb only uses documented sources and never reads, stores or sends your login tokens.
