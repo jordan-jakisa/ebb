@@ -3,7 +3,7 @@
 A small macOS menu bar app that shows how much of your Claude and Codex plan limits you have left.
 
 <p align="center">
-  <img src="assets/screenshot.png" width="905" alt="Ebb showing Claude and Codex usage">
+  <img src="assets/ebb-popover.png" alt="Ebb showing Claude and Codex usage">
 </p>
 
 Click the icon in the menu bar and a panel shows, for each provider:
